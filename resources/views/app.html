@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+{% set settings = page.props.settings %}
+<html lang="en" data-theme="{{ settings.dark_theme if settings.appearance == 'dark' else settings.theme }}">
+    <head>
+        <meta charset="utf-8">
+        {% if settings.appearance == 'system' %}
+        <script>
+            if (matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.dataset.theme = '{{ settings.dark_theme }}';
+            }
+        </script>
+        {% endif %}
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.bunny.net">
+        <link rel="stylesheet" href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600">
+
+        {{ vite_react_refresh() }}
+        {{ vite("resources/js/app.tsx", "resources/js/pages/" ~ page.component ~ ".tsx") }}
+        {{ inertia_head }}
+    </head>
+    <body class="antialiased">
+        {{ inertia }}
+    </body>
+</html>
