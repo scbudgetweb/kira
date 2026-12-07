@@ -1,557 +1,543 @@
 {
-  "project": {
-    "name": "Kira",
-    "key": "KIRA",
-    "description": "Local, single-user project management with kanban. Built with Laravel for Rust, Inertia, React and daisyUI."
-  },
-  "statuses": [
-    {
-      "name": "New",
-      "is_done": false
+    "project": {
+        "name": "Kira",
+        "key": "KIRA",
+        "description": "Local, single-user project management with kanban. Built with Laravel for Rust, Inertia, React and daisyUI."
     },
-    {
-      "name": "In Progress",
-      "is_done": false
-    },
-    {
-      "name": "Complete",
-      "is_done": true
-    }
-  ],
-  "issues": [
-    {
-      "number": 1,
-      "issue_type": "epic",
-      "title": "Foundation",
-      "description": "Projects, statuses, issues, kanban board and settings.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 2,
-      "issue_type": "bug",
-      "title": "Fix database connection (use Herd Postgres on [::1])",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 3,
-      "issue_type": "story",
-      "title": "Install daisyUI and dnd-kit",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 4,
-      "issue_type": "story",
-      "title": "Migrations and models: settings, projects, statuses, issues",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 5,
-      "issue_type": "story",
-      "title": "App layout with sidebar and project tabs",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 6,
-      "issue_type": "story",
-      "title": "Projects CRUD with default statuses (New, In Progress, Complete)",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 7,
-      "issue_type": "story",
-      "title": "Status management: add, rename, mark done, reorder, delete",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 8,
-      "issue_type": "story",
-      "title": "Issues CRUD with epics, types and priorities",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 9,
-      "issue_type": "story",
-      "title": "Kanban board with drag and drop",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 10,
-      "issue_type": "story",
-      "title": "Settings: app name, theme and logo upload",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 11,
-      "issue_type": "bug",
-      "title": "Fix HTTPS redirects behind Herd (APP_URL + trusted proxies)",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 12,
-      "issue_type": "story",
-      "title": "Feature tests for every resource",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 1,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 13,
-      "issue_type": "epic",
-      "title": "Backlog",
-      "description": "Features to build later.",
-      "priority": "medium",
-      "status": "New",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 14,
-      "issue_type": "story",
-      "title": "Comments on issues",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "issues"
-      ],
-      "comments": []
-    },
-    {
-      "number": 15,
-      "issue_type": "story",
-      "title": "Attachments on issues",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "issues"
-      ],
-      "comments": []
-    },
-    {
-      "number": 16,
-      "issue_type": "story",
-      "title": "Labels",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "issues"
-      ],
-      "comments": []
-    },
-    {
-      "number": 17,
-      "issue_type": "story",
-      "title": "Sprints",
-      "description": null,
-      "priority": "medium",
-      "status": "New",
-      "parent": 13,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 18,
-      "issue_type": "story",
-      "title": "Search across projects",
-      "description": null,
-      "priority": "medium",
-      "status": "New",
-      "parent": 13,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 19,
-      "issue_type": "story",
-      "title": "Activity history",
-      "description": null,
-      "priority": "medium",
-      "status": "New",
-      "parent": 13,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 20,
-      "issue_type": "story",
-      "title": "Due dates",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "issues"
-      ],
-      "comments": []
-    },
-    {
-      "number": 21,
-      "issue_type": "epic",
-      "title": "Documentation",
-      "description": "Confluence-style docs per project.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 22,
-      "issue_type": "story",
-      "title": "Pages table and Page model",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 23,
-      "issue_type": "story",
-      "title": "Docs tab with page tree and page CRUD",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 24,
-      "issue_type": "story",
-      "title": "Markdown editor with live preview",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 25,
-      "issue_type": "story",
-      "title": "Paste or upload images into pages",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 26,
-      "issue_type": "story",
-      "title": "Auto-link issue keys and /browse/{key} URLs",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 27,
-      "issue_type": "story",
-      "title": "Download docs as a single Markdown file or a zip folder",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 21,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 28,
-      "issue_type": "epic",
-      "title": "MCP server for Claude Code",
-      "description": "Claude Code can read and update Kira from any project through `https://kira.test/api/mcp`.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 29,
-      "issue_type": "story",
-      "title": "Share issue, page and project creation between the web UI and MCP tools",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 30,
-      "issue_type": "story",
-      "title": "JSON-RPC endpoint: initialize, ping, tools/list, tools/call",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 31,
-      "issue_type": "story",
-      "title": "Project, issue and docs tools",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 32,
-      "issue_type": "story",
-      "title": "Connect Claude Code card on the Settings page",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 33,
-      "issue_type": "story",
-      "title": "Feature tests and a live check with Claude Code",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 34,
-      "issue_type": "story",
-      "title": "Docs page: Claude Code (MCP)",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 28,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 35,
-      "issue_type": "task",
-      "title": "Seed the KIRA project on fresh installs",
-      "description": "`laravel migrate --seed` loads Kira's own issues and docs from `database/seeders/kira.json`, so open-source users have an example project straight away.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 36,
-      "issue_type": "task",
-      "title": "README, screenshots and MIT licence for open source",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": []
-    },
-    {
-      "number": 37,
-      "issue_type": "epic",
-      "title": "Issue details: comments, attachments, labels, due dates",
-      "description": "Plus a type-to-search box in the sidebar.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [],
-      "comments": [
-        "Done. Comments and attachments live on the issue page; labels are typed on the issue (Enter or comma) and listed in Project settings; due dates turn red when overdue. All of it is available to Claude through MCP (`add_comment`, `labels`, `due_on`)."
-      ]
-    },
-    {
-      "number": 38,
-      "issue_type": "story",
-      "title": "Sidebar search: filter projects, jump to issue keys",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "ui"
-      ],
-      "comments": []
-    },
-    {
-      "number": 39,
-      "issue_type": "story",
-      "title": "Render issue descriptions as Markdown",
-      "description": null,
-      "priority": "medium",
-      "status": "Complete",
-      "parent": 37,
-      "due_on": null,
-      "labels": [
-        "issues"
-      ],
-      "comments": []
-    },
-    {
-      "number": 40,
-      "issue_type": "story",
-      "title": "Light / dark / system switch in the top bar",
-      "description": "Settings has a light theme and a dark theme; the top-bar switch picks light, dark or follow the OS. System mode is applied by an inline script in `app.html` before first paint, so there is no flash.",
-      "priority": "medium",
-      "status": "Complete",
-      "parent": null,
-      "due_on": null,
-      "labels": [
-        "ui"
-      ],
-      "comments": []
-    }
-  ],
-  "pages": [
-    {
-      "id": 3,
-      "parent_id": null,
-      "title": "Overview",
-      "body": "Kira is a self-hosted, single-user project management tool: a lightweight alternative to Jira for issues and kanban, with Confluence-style documentation built in.\n\n## What it does\n\n- **Projects**, each with a short key (e.g. `KIRA`), so issues are numbered `KIRA-1`, `KIRA-2`, …\n- **Issues** of four types (epic, story, task, bug) with priorities. Stories, tasks and bugs can belong to an epic.\n- **Kanban board** per project. The columns are the project's statuses, and you drag cards between and within them.\n- **Statuses** per project. Every new project starts with *New → In Progress → Complete*, and you can add, rename, reorder and mark them as \"done\".\n- **Docs** per project: a tree of Markdown pages with images. Issue keys such as KIRA-1 link to the issue automatically.\n- **Download docs** as a single Markdown file or a zip folder of Markdown files, for investors or the repository.\n- **Settings** in the app: name, theme and logo. Nothing is configured by editing files.\n\n## Who it's for\n\nKira runs locally for one person. There are no accounts or teams. Work on Kira itself is tracked in the KIRA project.\n\n## Status\n\n- Foundation: complete, see KIRA-1.\n- Documentation: complete, see KIRA-21.\n- MCP server for Claude Code: complete, see KIRA-28.\n- Issue details (comments, attachments, labels, due dates): complete, see KIRA-37.\n- Backlog: KIRA-13.\n"
-    },
-    {
-      "id": 4,
-      "parent_id": null,
-      "title": "Getting started",
-      "body": "How to run Kira locally for development.\n\n## Requirements\n\n- Rust (edition 2024) and Cargo\n- Node.js 22+\n- PostgreSQL. The development setup uses Laravel Herd's PostgreSQL.\n- Laravel Herd, which serves the app at `https://kira.test`\n\n## Setup\n\n```bash\ncp .env.example .env        # then set the values below\nnpm install\ncargo run -- migrate --seed # creates the tables and loads the KIRA example project\nnpm run dev                 # Rust server, queue worker and Vite together\n```\n\nKey `.env` values:\n\n| Variable | Value | Why |\n| --- | --- | --- |\n| `APP_URL` | `https://kira.test` | Herd serves the site over HTTPS |\n| `DATABASE_URL` | `postgres://postgres@[::1]:5432/kira` | Use `[::1]`, not `127.0.0.1`. Another service (e.g. Docker) may hold IPv4 port 5432 |\n\n## Everyday commands\n\n| Task | Command |\n| --- | --- |\n| Run tests | `cargo test` |\n| Lint Rust | `cargo clippy --all-targets` |\n| Format Rust | `cargo fmt` |\n| Type-check frontend | `npm run types:check` |\n| Lint/format frontend | `npm run check` / `npm run check:fix` |\n| Build frontend | `npm run build` |\n| List routes | `cargo run -- route:list` |\n| New migration | `cargo run -- make:migration create_things_table` |\n\nThe seeder (`database/seeders/kira.rs`) loads Kira's own issues and docs from `database/seeders/kira.json`, a snapshot exported through the MCP endpoint. It skips the project if the KIRA key already exists.\n\nTests run against an isolated copy of the database and roll back automatically.\n\n## Gotchas\n\n- **Pool timed out connecting to Postgres:** check which server owns port 5432. The fix is the `[::1]` address above.\n- **Forms do nothing in the browser:** `APP_URL` must be `https`. The app also trusts Herd's local proxy (`trust_proxies` in `src/app.rs`) so that redirects stay on HTTPS.\n- **Never run `migrate:fresh` on a database with real data.** It drops every table."
-    },
-    {
-      "id": 5,
-      "parent_id": null,
-      "title": "Architecture",
-      "body": "## Stack\n\n| Layer | Technology |\n| --- | --- |\n| Backend | Laravel for Rust (`laravel-rust` crate), on Axum |\n| Database | PostgreSQL, via the framework's typed models and migrations |\n| Frontend | Inertia v3 + React 19 + TypeScript |\n| Styling | Tailwind CSS v4 + daisyUI v5 (themes chosen in Settings) |\n| Board drag and drop | `@dnd-kit` |\n| Docs rendering | `react-markdown` + `remark-gfm` + Tailwind Typography |\n| Docs zip export | `zip` crate |\n\nLaravel for Rust mirrors Laravel PHP's ideas (routes, handlers like controllers, models, migrations, validation, Inertia) with Rust types checked at compile time.\n\n## Directory layout\n\n| Path | Contains |\n| --- | --- |\n| `src/app.rs` | App configuration: migrations, routing, middleware, trusted proxies |\n| `src/routes/web.rs` | All web routes |\n| `src/http/handlers/` | Request handlers, one module per resource |\n| `src/http/middleware/handle_inertia_requests.rs` | Props shared with every page (settings, project list) |\n| `src/models/` | Models with their enums and factories |\n| `src/actions/docs.rs` | Docs export: single Markdown file and zip |\n| `database/migrations/` | Forward-only migrations |\n| `resources/js/pages/` | One React component per Inertia page |\n| `resources/js/layouts/` | `AppLayout` (sidebar, project tabs) and `DocsLayout` |\n| `resources/js/components/` | Shared UI: issue fields, badges, Markdown renderer |\n| `tests/` | HTTP feature tests, one file per resource |\n\n## Conventions\n\n- **Resource handlers** use only `index`, `create`, `store`, `show`, `edit`, `update` and `destroy`. Anything else gets its own small handler. For example, moving a card is `issue_positions::update`, not a custom `move` action.\n- **Validation** lives in typed input structs next to the handler (similar to Form Requests).\n- **Settings live in the database** and are edited in the UI, never in config files.\n- **Every change ships with feature tests.**\n\n## Request flow\n\n1. A browser request reaches a route in `src/routes/web.rs`.\n2. The handler loads models (route model binding), validates input and does the work.\n3. It returns either `inertia::render(\"Page/Name\", props)`, which renders the React page, or a redirect after a form submission.\n4. `HandleInertiaRequests` adds the shared props (app settings, sidebar projects) to every page."
-    },
-    {
-      "id": 6,
-      "parent_id": null,
-      "title": "Data model",
-      "body": "## Tables\n\n| Table | Purpose | Key columns |\n| --- | --- | --- |\n| `settings` | One row of app settings | `app_name`, `theme`, `logo_path` |\n| `projects` | A project | `name`, `key` (unique, uppercase letters), `description`, `next_number` |\n| `statuses` | A project's board columns | `project_id`, `name`, `position`, `is_done` |\n| `issues` | Epics, stories, tasks, bugs | `project_id`, `status_id`, `parent_id` (epic), `number`, `issue_type`, `priority`, `position`, `due_on` |\n| `comments` | Markdown comments on an issue | `issue_id`, `body` |\n| `attachments` | Files attached to an issue | `issue_id`, `name` (as uploaded), `path`, `size` |\n| `labels` | A project's labels | `project_id`, `name` (unique per project) |\n| `issue_label` | Which labels an issue has | `issue_id`, `label_id` |\n| `pages` | Documentation pages | `project_id`, `parent_id` (parent page), `title`, `body` (Markdown), `position` |\n\nThe `users`, `sessions`, `cache` and `jobs` tables come from the framework. Kira has no logins yet.\n\n## Relationships\n\n- A project has many statuses, issues, pages and labels. Deleting a project deletes all of them, plus its uploaded doc images and attachments.\n- An issue has many comments and attachments, and many labels through `issue_label`. Labels are created the first time they're typed on an issue, and stay in the project until they're deleted in Project settings.\n- An issue belongs to one status in the same project.\n- An issue may belong to an epic in the same project (`parent_id`). Epics can't have a parent.\n- A page may have a parent page in the same project. Deleting a page deletes its sub-pages.\n\n## Numbering and ordering\n\n- **Issue numbers** come from `projects.next_number`, which increases in the same transaction that creates the issue. Numbers are never reused.\n- **Board order:** `issues.position` within a status. Moving a card renumbers its column.\n- **Status order** and **page order** work the same way, through `position`.\n\n## Files\n\n- Logo: `storage/app/public/logos/`\n- Doc images: `storage/app/public/docs/{project_id}/`\n- Attachments: `storage/app/public/attachments/{project_id}/{issue_id}/`, under random names. `/attachments/{id}` downloads one under its original name.\n\nAll are served from `/storage/...`."
-    },
-    {
-      "id": 7,
-      "parent_id": null,
-      "title": "Decisions",
-      "body": "A short record of the decisions taken while building Kira, and why.\n\n| Decision | Why |\n| --- | --- |\n| Single user, no login | It runs locally for one person. Add auth before exposing it on a network. |\n| Laravel for Rust + Inertia/React | Laravel-style productivity with a compiled, typed backend. |\n| daisyUI instead of a component library | Consistent styling and runtime themes for very little code. |\n| Settings stored in the database | Everything is configurable in the UI, including the logo upload. |\n| Default statuses New / In Progress / Complete | Every project gets a usable board immediately. |\n| Markdown for docs, not WYSIWYG | Portable, works in Git and in exports, and keeps the code small. |\n| Docs exported as one `.md` or a zip | Investors get one file; developers can commit the folder to `docs/`. |\n| Image links stored as `/storage/...` paths | They don't depend on the host. The zip export rewrites them to relative paths. |\n| PostgreSQL on `[::1]` | Avoids a clash with another service on IPv4 port 5432. |\n| Trusted local proxy + https `APP_URL` | Herd terminates TLS, so redirects must stay on HTTPS. |\n| Hand-written MCP endpoint, not a library | Only four JSON-RPC methods are needed. `laravel/mcp` is PHP-only, and `rmcp` brings sessions and SSE. See [Claude Code (MCP)](/pages/8). |\n"
-    },
-    {
-      "id": 8,
-      "parent_id": null,
-      "title": "Claude Code (MCP)",
-      "body": "Kira has an MCP endpoint, so Claude Code (or any MCP client) can read and update projects, issues and docs directly. It doesn't need to read Kira's code or click through the UI. This page covers how it's set up and how it works (KIRA-28).\n\n## Connect\n\nRun this once. It's also on the **Settings** page, with a copy button:\n\n```bash\nclaude mcp add --scope user --transport http kira https://kira.test/api/mcp\n```\n\n`--scope user` makes Kira available in every project on this machine. Kira must be running. Check the connection with `claude mcp list`.\n\nThen ask Claude things like:\n\n- \"Track this plan in Kira\": Claude creates an epic and a story per step.\n- \"What's left in KIRA?\"\n- \"Move KIRA-12 to Complete.\"\n- \"Write up the architecture as a docs page in my other project.\"\n\n## Tools\n\n| Tool | What it does |\n| --- | --- |\n| `list_projects` | Projects with their key, description and statuses |\n| `create_project` | New project, with the default statuses |\n| `list_issues` | A project's issues, filtered by status, type, label or title text |\n| `get_issue` | One issue by key (e.g. `KIRA-12`), with its description, labels, due date, comments, attachments and child issues |\n| `create_issue` | New issue. Defaults: task, medium, first status |\n| `update_issue` | Change any field. `status` moves it on the board, `parent: \"\"` removes it from its epic, `labels` replaces its labels, and `due_on: \"\"` clears the due date |\n| `add_comment` | Add a Markdown comment to an issue |\n| `list_pages` / `get_page` | Docs pages: the tree, or one page's Markdown |\n| `create_page` / `update_page` | Write docs. `parent_id: 0` moves a page to the top level |\n\nTools take **keys and names**, not database ids: `KIRA`, `KIRA-12`, `In Progress`. Docs pages are the exception and use ids.\n\nThere are no delete tools on purpose. Deleting is done in the web UI.\n\n## How it works\n\n- `POST /api/mcp` takes MCP's JSON-RPC messages: `initialize`, `ping`, `tools/list` and `tools/call`. It's stateless and replies with plain JSON (no SSE). Notifications get `202`, and `GET` gets `405`.\n- The `initialize` reply includes **instructions** that tell Claude Kira's conventions: one epic per plan, stories under it, done status when finished.\n- The tools fill the same input structs as the web forms (`NewProject`, `IssueForm`, `PageForm`) and call the same `insert`/`save` functions. They follow exactly the same rules as the UI. Validation errors come back as tool errors with every message, so Claude can fix the call and retry.\n- The handler reads the raw request body instead of `request.json()`, because Laravel's input middleware would trim Markdown and turn `\"\"` into `null`.\n- There's no auth, because Kira is local and single-user, like the web UI.\n\nCode: `src/http/handlers/mcp.rs` (protocol) and `src/mcp/` (tools). Tests: `tests/mcp.rs`.\n\n## Why not a library?\n\n`laravel/mcp` is PHP-only. The Rust SDK (`rmcp`) brings sessions and SSE streaming, and would need mounting outside the framework's routing. Kira needs only four methods, so a small hand-written endpoint was simpler. See [Decisions](/pages/7).\n"
-    }
-  ]
+    "statuses": [
+        {
+            "name": "New",
+            "is_done": false
+        },
+        {
+            "name": "In Progress",
+            "is_done": false
+        },
+        {
+            "name": "Complete",
+            "is_done": true
+        }
+    ],
+    "issues": [
+        {
+            "number": 1,
+            "issue_type": "epic",
+            "title": "Foundation",
+            "description": "Projects, statuses, issues, kanban board and settings.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 2,
+            "issue_type": "bug",
+            "title": "Fix database connection (use Herd Postgres on [::1])",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 3,
+            "issue_type": "story",
+            "title": "Install daisyUI and dnd-kit",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 4,
+            "issue_type": "story",
+            "title": "Migrations and models: settings, projects, statuses, issues",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 5,
+            "issue_type": "story",
+            "title": "App layout with sidebar and project tabs",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 6,
+            "issue_type": "story",
+            "title": "Projects CRUD with default statuses (New, In Progress, Complete)",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 7,
+            "issue_type": "story",
+            "title": "Status management: add, rename, mark done, reorder, delete",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 8,
+            "issue_type": "story",
+            "title": "Issues CRUD with epics, types and priorities",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 9,
+            "issue_type": "story",
+            "title": "Kanban board with drag and drop",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 10,
+            "issue_type": "story",
+            "title": "Settings: app name, theme and logo upload",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 11,
+            "issue_type": "bug",
+            "title": "Fix HTTPS redirects behind Herd (APP_URL + trusted proxies)",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 12,
+            "issue_type": "story",
+            "title": "Feature tests for every resource",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 1,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 13,
+            "issue_type": "epic",
+            "title": "Backlog",
+            "description": "Features to build later.",
+            "priority": "medium",
+            "status": "New",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 14,
+            "issue_type": "story",
+            "title": "Comments on issues",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["issues"],
+            "comments": []
+        },
+        {
+            "number": 15,
+            "issue_type": "story",
+            "title": "Attachments on issues",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["issues"],
+            "comments": []
+        },
+        {
+            "number": 16,
+            "issue_type": "story",
+            "title": "Labels",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["issues"],
+            "comments": []
+        },
+        {
+            "number": 17,
+            "issue_type": "story",
+            "title": "Sprints",
+            "description": null,
+            "priority": "medium",
+            "status": "New",
+            "parent": 13,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 18,
+            "issue_type": "story",
+            "title": "Search across projects",
+            "description": null,
+            "priority": "medium",
+            "status": "New",
+            "parent": 13,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 19,
+            "issue_type": "story",
+            "title": "Activity history",
+            "description": null,
+            "priority": "medium",
+            "status": "New",
+            "parent": 13,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 20,
+            "issue_type": "story",
+            "title": "Due dates",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["issues"],
+            "comments": []
+        },
+        {
+            "number": 21,
+            "issue_type": "epic",
+            "title": "Documentation",
+            "description": "Confluence-style docs per project.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 22,
+            "issue_type": "story",
+            "title": "Pages table and Page model",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 23,
+            "issue_type": "story",
+            "title": "Docs tab with page tree and page CRUD",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 24,
+            "issue_type": "story",
+            "title": "Markdown editor with live preview",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 25,
+            "issue_type": "story",
+            "title": "Paste or upload images into pages",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 26,
+            "issue_type": "story",
+            "title": "Auto-link issue keys and /browse/{key} URLs",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 27,
+            "issue_type": "story",
+            "title": "Download docs as a single Markdown file or a zip folder",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 21,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 28,
+            "issue_type": "epic",
+            "title": "MCP server for Claude Code",
+            "description": "Claude Code can read and update Kira from any project through `https://kira.test/api/mcp`.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 29,
+            "issue_type": "story",
+            "title": "Share issue, page and project creation between the web UI and MCP tools",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 30,
+            "issue_type": "story",
+            "title": "JSON-RPC endpoint: initialize, ping, tools/list, tools/call",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 31,
+            "issue_type": "story",
+            "title": "Project, issue and docs tools",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 32,
+            "issue_type": "story",
+            "title": "Connect Claude Code card on the Settings page",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 33,
+            "issue_type": "story",
+            "title": "Feature tests and a live check with Claude Code",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 34,
+            "issue_type": "story",
+            "title": "Docs page: Claude Code (MCP)",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 28,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 35,
+            "issue_type": "task",
+            "title": "Seed the KIRA project on fresh installs",
+            "description": "`laravel migrate --seed` loads Kira's own issues and docs from `database/seeders/kira.json`, so open-source users have an example project straight away.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 36,
+            "issue_type": "task",
+            "title": "README, screenshots and MIT licence for open source",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": []
+        },
+        {
+            "number": 37,
+            "issue_type": "epic",
+            "title": "Issue details: comments, attachments, labels, due dates",
+            "description": "Plus a type-to-search box in the sidebar.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": [],
+            "comments": [
+                "Done. Comments and attachments live on the issue page; labels are typed on the issue (Enter or comma) and listed in Project settings; due dates turn red when overdue. All of it is available to Claude through MCP (`add_comment`, `labels`, `due_on`)."
+            ]
+        },
+        {
+            "number": 38,
+            "issue_type": "story",
+            "title": "Sidebar search: filter projects, jump to issue keys",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["ui"],
+            "comments": []
+        },
+        {
+            "number": 39,
+            "issue_type": "story",
+            "title": "Render issue descriptions as Markdown",
+            "description": null,
+            "priority": "medium",
+            "status": "Complete",
+            "parent": 37,
+            "due_on": null,
+            "labels": ["issues"],
+            "comments": []
+        },
+        {
+            "number": 40,
+            "issue_type": "story",
+            "title": "Light / dark / system switch in the top bar",
+            "description": "Settings has a light theme and a dark theme; the top-bar switch picks light, dark or follow the OS. System mode is applied by an inline script in `app.html` before first paint, so there is no flash.",
+            "priority": "medium",
+            "status": "Complete",
+            "parent": null,
+            "due_on": null,
+            "labels": ["ui"],
+            "comments": []
+        }
+    ],
+    "pages": [
+        {
+            "id": 3,
+            "parent_id": null,
+            "title": "Overview",
+            "body": "Kira is a self-hosted, single-user project management tool: a lightweight alternative to Jira for issues and kanban, with Confluence-style documentation built in.\n\n## What it does\n\n- **Projects**, each with a short key (e.g. `KIRA`), so issues are numbered `KIRA-1`, `KIRA-2`, …\n- **Issues** of four types (epic, story, task, bug) with priorities. Stories, tasks and bugs can belong to an epic.\n- **Kanban board** per project. The columns are the project's statuses, and you drag cards between and within them.\n- **Statuses** per project. Every new project starts with *New → In Progress → Complete*, and you can add, rename, reorder and mark them as \"done\".\n- **Docs** per project: a tree of Markdown pages with images. Issue keys such as KIRA-1 link to the issue automatically.\n- **Download docs** as a single Markdown file or a zip folder of Markdown files, for investors or the repository.\n- **Settings** in the app: name, theme and logo. Nothing is configured by editing files.\n\n## Who it's for\n\nKira runs locally for one person. There are no accounts or teams. Work on Kira itself is tracked in the KIRA project.\n\n## Status\n\n- Foundation: complete, see KIRA-1.\n- Documentation: complete, see KIRA-21.\n- MCP server for Claude Code: complete, see KIRA-28.\n- Issue details (comments, attachments, labels, due dates): complete, see KIRA-37.\n- Backlog: KIRA-13.\n"
+        },
+        {
+            "id": 4,
+            "parent_id": null,
+            "title": "Getting started",
+            "body": "How to run Kira locally for development.\n\n## Requirements\n\n- Rust (edition 2024) and Cargo\n- Node.js 22+\n- PostgreSQL. The development setup uses Laravel Herd's PostgreSQL.\n- Laravel Herd, which serves the app at `https://kira.test`\n\n## Setup\n\n```bash\ncp .env.example .env        # then set the values below\nnpm install\ncargo run -- migrate --seed # creates the tables and loads the KIRA example project\nnpm run dev                 # Rust server, queue worker and Vite together\n```\n\nKey `.env` values:\n\n| Variable | Value | Why |\n| --- | --- | --- |\n| `APP_URL` | `https://kira.test` | Herd serves the site over HTTPS |\n| `DATABASE_URL` | `postgres://postgres@[::1]:5432/kira` | Use `[::1]`, not `127.0.0.1`. Another service (e.g. Docker) may hold IPv4 port 5432 |\n\n## Everyday commands\n\n| Task | Command |\n| --- | --- |\n| Run tests | `cargo test` |\n| Lint Rust | `cargo clippy --all-targets` |\n| Format Rust | `cargo fmt` |\n| Type-check frontend | `npm run types:check` |\n| Lint/format frontend | `npm run check` / `npm run check:fix` |\n| Build frontend | `npm run build` |\n| List routes | `cargo run -- route:list` |\n| New migration | `cargo run -- make:migration create_things_table` |\n\nThe seeder (`database/seeders/kira.rs`) loads Kira's own issues and docs from `database/seeders/kira.json`, a snapshot exported through the MCP endpoint. It skips the project if the KIRA key already exists.\n\nTests run against an isolated copy of the database and roll back automatically.\n\n## Gotchas\n\n- **Pool timed out connecting to Postgres:** check which server owns port 5432. The fix is the `[::1]` address above.\n- **Forms do nothing in the browser:** `APP_URL` must be `https`. The app also trusts Herd's local proxy (`trust_proxies` in `src/app.rs`) so that redirects stay on HTTPS.\n- **Never run `migrate:fresh` on a database with real data.** It drops every table."
+        },
+        {
+            "id": 5,
+            "parent_id": null,
+            "title": "Architecture",
+            "body": "## Stack\n\n| Layer | Technology |\n| --- | --- |\n| Backend | Laravel for Rust (`laravel-rust` crate), on Axum |\n| Database | PostgreSQL, via the framework's typed models and migrations |\n| Frontend | Inertia v3 + React 19 + TypeScript |\n| Styling | Tailwind CSS v4 + daisyUI v5 (themes chosen in Settings) |\n| Board drag and drop | `@dnd-kit` |\n| Docs rendering | `react-markdown` + `remark-gfm` + Tailwind Typography |\n| Docs zip export | `zip` crate |\n\nLaravel for Rust mirrors Laravel PHP's ideas (routes, handlers like controllers, models, migrations, validation, Inertia) with Rust types checked at compile time.\n\n## Directory layout\n\n| Path | Contains |\n| --- | --- |\n| `src/app.rs` | App configuration: migrations, routing, middleware, trusted proxies |\n| `src/routes/web.rs` | All web routes |\n| `src/http/handlers/` | Request handlers, one module per resource |\n| `src/http/middleware/handle_inertia_requests.rs` | Props shared with every page (settings, project list) |\n| `src/models/` | Models with their enums and factories |\n| `src/actions/docs.rs` | Docs export: single Markdown file and zip |\n| `database/migrations/` | Forward-only migrations |\n| `resources/js/pages/` | One React component per Inertia page |\n| `resources/js/layouts/` | `AppLayout` (sidebar, project tabs) and `DocsLayout` |\n| `resources/js/components/` | Shared UI: issue fields, badges, Markdown renderer |\n| `tests/` | HTTP feature tests, one file per resource |\n\n## Conventions\n\n- **Resource handlers** use only `index`, `create`, `store`, `show`, `edit`, `update` and `destroy`. Anything else gets its own small handler. For example, moving a card is `issue_positions::update`, not a custom `move` action.\n- **Validation** lives in typed input structs next to the handler (similar to Form Requests).\n- **Settings live in the database** and are edited in the UI, never in config files.\n- **Every change ships with feature tests.**\n\n## Request flow\n\n1. A browser request reaches a route in `src/routes/web.rs`.\n2. The handler loads models (route model binding), validates input and does the work.\n3. It returns either `inertia::render(\"Page/Name\", props)`, which renders the React page, or a redirect after a form submission.\n4. `HandleInertiaRequests` adds the shared props (app settings, sidebar projects) to every page."
+        },
+        {
+            "id": 6,
+            "parent_id": null,
+            "title": "Data model",
+            "body": "## Tables\n\n| Table | Purpose | Key columns |\n| --- | --- | --- |\n| `settings` | One row of app settings | `app_name`, `theme`, `logo_path` |\n| `projects` | A project | `name`, `key` (unique, uppercase letters), `description`, `next_number` |\n| `statuses` | A project's board columns | `project_id`, `name`, `position`, `is_done` |\n| `issues` | Epics, stories, tasks, bugs | `project_id`, `status_id`, `parent_id` (epic), `number`, `issue_type`, `priority`, `position`, `due_on` |\n| `comments` | Markdown comments on an issue | `issue_id`, `body` |\n| `attachments` | Files attached to an issue | `issue_id`, `name` (as uploaded), `path`, `size` |\n| `labels` | A project's labels | `project_id`, `name` (unique per project) |\n| `issue_label` | Which labels an issue has | `issue_id`, `label_id` |\n| `pages` | Documentation pages | `project_id`, `parent_id` (parent page), `title`, `body` (Markdown), `position` |\n\nThe `users`, `sessions`, `cache` and `jobs` tables come from the framework. Kira has no logins yet.\n\n## Relationships\n\n- A project has many statuses, issues, pages and labels. Deleting a project deletes all of them, plus its uploaded doc images and attachments.\n- An issue has many comments and attachments, and many labels through `issue_label`. Labels are created the first time they're typed on an issue, and stay in the project until they're deleted in Project settings.\n- An issue belongs to one status in the same project.\n- An issue may belong to an epic in the same project (`parent_id`). Epics can't have a parent.\n- A page may have a parent page in the same project. Deleting a page deletes its sub-pages.\n\n## Numbering and ordering\n\n- **Issue numbers** come from `projects.next_number`, which increases in the same transaction that creates the issue. Numbers are never reused.\n- **Board order:** `issues.position` within a status. Moving a card renumbers its column.\n- **Status order** and **page order** work the same way, through `position`.\n\n## Files\n\n- Logo: `storage/app/public/logos/`\n- Doc images: `storage/app/public/docs/{project_id}/`\n- Attachments: `storage/app/public/attachments/{project_id}/{issue_id}/`, under random names. `/attachments/{id}` downloads one under its original name.\n\nAll are served from `/storage/...`."
+        },
+        {
+            "id": 7,
+            "parent_id": null,
+            "title": "Decisions",
+            "body": "A short record of the decisions taken while building Kira, and why.\n\n| Decision | Why |\n| --- | --- |\n| Single user, no login | It runs locally for one person. Add auth before exposing it on a network. |\n| Laravel for Rust + Inertia/React | Laravel-style productivity with a compiled, typed backend. |\n| daisyUI instead of a component library | Consistent styling and runtime themes for very little code. |\n| Settings stored in the database | Everything is configurable in the UI, including the logo upload. |\n| Default statuses New / In Progress / Complete | Every project gets a usable board immediately. |\n| Markdown for docs, not WYSIWYG | Portable, works in Git and in exports, and keeps the code small. |\n| Docs exported as one `.md` or a zip | Investors get one file; developers can commit the folder to `docs/`. |\n| Image links stored as `/storage/...` paths | They don't depend on the host. The zip export rewrites them to relative paths. |\n| PostgreSQL on `[::1]` | Avoids a clash with another service on IPv4 port 5432. |\n| Trusted local proxy + https `APP_URL` | Herd terminates TLS, so redirects must stay on HTTPS. |\n| Hand-written MCP endpoint, not a library | Only four JSON-RPC methods are needed. `laravel/mcp` is PHP-only, and `rmcp` brings sessions and SSE. See [Claude Code (MCP)](/pages/8). |\n"
+        },
+        {
+            "id": 8,
+            "parent_id": null,
+            "title": "Claude Code (MCP)",
+            "body": "Kira has an MCP endpoint, so Claude Code (or any MCP client) can read and update projects, issues and docs directly. It doesn't need to read Kira's code or click through the UI. This page covers how it's set up and how it works (KIRA-28).\n\n## Connect\n\nRun this once. It's also on the **Settings** page, with a copy button:\n\n```bash\nclaude mcp add --scope user --transport http kira https://kira.test/api/mcp\n```\n\n`--scope user` makes Kira available in every project on this machine. Kira must be running. Check the connection with `claude mcp list`.\n\nThen ask Claude things like:\n\n- \"Track this plan in Kira\": Claude creates an epic and a story per step.\n- \"What's left in KIRA?\"\n- \"Move KIRA-12 to Complete.\"\n- \"Write up the architecture as a docs page in my other project.\"\n\n## Tools\n\n| Tool | What it does |\n| --- | --- |\n| `list_projects` | Projects with their key, description and statuses |\n| `create_project` | New project, with the default statuses |\n| `list_issues` | A project's issues, filtered by status, type, label or title text |\n| `get_issue` | One issue by key (e.g. `KIRA-12`), with its description, labels, due date, comments, attachments and child issues |\n| `create_issue` | New issue. Defaults: task, medium, first status |\n| `update_issue` | Change any field. `status` moves it on the board, `parent: \"\"` removes it from its epic, `labels` replaces its labels, and `due_on: \"\"` clears the due date |\n| `add_comment` | Add a Markdown comment to an issue |\n| `list_pages` / `get_page` | Docs pages: the tree, or one page's Markdown |\n| `create_page` / `update_page` | Write docs. `parent_id: 0` moves a page to the top level |\n\nTools take **keys and names**, not database ids: `KIRA`, `KIRA-12`, `In Progress`. Docs pages are the exception and use ids.\n\nThere are no delete tools on purpose. Deleting is done in the web UI.\n\n## How it works\n\n- `POST /api/mcp` takes MCP's JSON-RPC messages: `initialize`, `ping`, `tools/list` and `tools/call`. It's stateless and replies with plain JSON (no SSE). Notifications get `202`, and `GET` gets `405`.\n- The `initialize` reply includes **instructions** that tell Claude Kira's conventions: one epic per plan, stories under it, done status when finished.\n- The tools fill the same input structs as the web forms (`NewProject`, `IssueForm`, `PageForm`) and call the same `insert`/`save` functions. They follow exactly the same rules as the UI. Validation errors come back as tool errors with every message, so Claude can fix the call and retry.\n- The handler reads the raw request body instead of `request.json()`, because Laravel's input middleware would trim Markdown and turn `\"\"` into `null`.\n- There's no auth, because Kira is local and single-user, like the web UI.\n\nCode: `src/http/handlers/mcp.rs` (protocol) and `src/mcp/` (tools). Tests: `tests/mcp.rs`.\n\n## Why not a library?\n\n`laravel/mcp` is PHP-only. The Rust SDK (`rmcp`) brings sessions and SSE streaming, and would need mounting outside the framework's routing. Kira needs only four methods, so a small hand-written endpoint was simpler. See [Decisions](/pages/7).\n"
+        }
+    ]
 }
