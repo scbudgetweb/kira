@@ -30,12 +30,12 @@ You need:
 - PostgreSQL
 
 ```bash
-git clone <this repo> kira && cd kira
+git clone https://github.com/scbudgetweb/kira.git && cd kira
 cp .env.example .env
 cargo run -- key:generate
 ```
 
-Create a database (e.g. `createdb kira`) and point `DATABASE_URL` in `.env` at it. Then run:
+Create a database and point `DATABASE_URL` in `.env` at it. Then run:
 
 ```bash
 npm install
